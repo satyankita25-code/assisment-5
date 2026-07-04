@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+}
+
+.navbar {
+  background: #1f2937;
+  color: white;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a.active {
+  color: #38bdf8;
+}
+
+.container {
+  width: 90%;
+  margin: 30px auto;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  color: green;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  background: royalblue;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background: #003ecb;
+}
+
+.loader {
+  text-align: center;
+  font-size: 24px;
+  margin-top: 80px;
+}
+
+.details {
+  background: white;
+  width: 500px;
+  max-width: 95%;
+  margin: 40px auto;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.15);
+}
+
+.details img {
+  margin-bottom: 20px;
+}
+
+.details h1 {
+  margin-bottom: 15px;
+}
+
+.details h2 {
+  color: green;
+  margin-bottom: 20px;
+}
+
+.details p {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.backBtn {
+  margin-bottom: 20px;
+  padding: 10px 18px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.backBtn:hover {
+  background: #1d4ed8;
+}
+
+.notFound {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.notFound h1 {
+  font-size: 70px;
+  color: crimson;
+}
+
+.notFound p {
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+.notFound a {
+  text-decoration: none;
+  color: white;
+  background: royalblue;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
